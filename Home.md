@@ -15,13 +15,13 @@ You can either download the full collection in a single datapack or [download th
 - [Latest release (v1a)](https://github.com/daenvil/vegancraft/releases/download/v1a/vegancraft-DP_v1a.zip)
 - [Required resourcepack](https://github.com/daenvil/vegancraft/releases/download/v1a/vegancraft-RP_v1a.zip)
 
-Both the datapack and the resourcepack are compatible with **any Minecraft version above 1.16.2** (included)[^1]. 
-
-[^1]: The resourcepack will give you a warning if you are not using 1.19, but it will work. Both datapack and resourcepack were tested on 1.16.5, 1.17.1, 1.18.2, and 1.19; and also on multiplayer).
+Both the datapack and the resourcepack are compatible with **any Minecraft version above 1.16.2** (included)<sup>[1](#myfootnote1)</sup>.
 
 ### Installation
 - Drop the datapack zip file inside the "datapacks" folder of your world folder (*\<your minecraft folder\>/saves/\<your world\>/datapacks/*).
 - Drop the resourcepack zip file inside the "resourcepacks" folder of your minecraft folder.
+
+_<a name="myfootnote1">1</a>: The resourcepack will give you a warning if you are not using 1.19, but it will work. Both datapack and resourcepack were tested on 1.16.5, 1.17.1, 1.18.2, and 1.19; and also on multiplayer)._
 
 ## Features
 This datapack aims to make any vanilla feature available without hurting or using any mob. The currently implemented features, also available as individual datapacks, are:
@@ -52,7 +52,7 @@ Alternatives for string, wool, and leather.
 
 You are allowed to:
 
-- Download, use, and edit this datapack[^2] **for personal use**.
+- Download, use, and edit this datapack<sup>[2](#myfootnote2)</sup> **for personal use**.
 - Use this datapack or variations of it in a Minecraft server.
 - Create public content that uses this datapack or variations of it (e.g. gameplay videos on online platforms), as long as you **acknowledge me (Daenvil) as the author of this datapack** and provide a link to this Github repository.
 
@@ -60,7 +60,7 @@ You are not allowed to:
 
 - Publish this datapack or variations of it without explicit permission from me.
 
-[^2]: For all legal purposes, "this datapack" refers to all the files (source code, images, and any other) present in this repository.
+_<a name="myfootnote2">2</a>: For all legal purposes, "this datapack" refers to all the files (source code, images, and any other) present in this repository._
 
 ## Contributing
 If you wish to contribute in any way to the development of Vegancraft, you can [contact me](#contact) on any platform, I will gladly welcome feature suggestions or even collaborators.
