@@ -1,5 +1,7 @@
 <img src="https://github.com/daenvil/vegancraft/blob/1.16.2%2B/datapack/pack.png" alt="logo" align="right"/>
 
+# Daenvil's Vegancraft
+
 A datapack/collection of datapacks\* which makes a vegan gamestyle possible in a vanilla-like way without missing any game features.
 
 You can either download the full collection in a single datapack or [download the individual datapacks as desired](#features).
