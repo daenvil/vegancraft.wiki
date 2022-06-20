@@ -1,6 +1,5 @@
 <img src="https://github.com/daenvil/vegancraft/blob/1.16.2%2B/docs/assets/vegan_food/pack.png" alt="logo" align="right"/>
 
-# Plant-based Foods
 A datapack that adds vegan alternatives to dairy, eggs, honey, and meat.
 
 ## Downloads
