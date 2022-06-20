@@ -1,4 +1,4 @@
-Created by Daenvil.
+_Vegancraft_ is a collection of datapacks created by Daenvil.
 
 ## Contact
 
