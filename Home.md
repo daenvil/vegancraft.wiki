@@ -21,7 +21,7 @@ Both the datapack and the resourcepack are compatible with **any Minecraft versi
 - Drop the datapack zip file inside the "datapacks" folder of your world folder (*\<your minecraft folder\>/saves/\<your world\>/datapacks/*).
 - Drop the resourcepack zip file inside the "resourcepacks" folder of your minecraft folder.
 
-_<a name="myfootnote1">1</a>: The resourcepack will give you a warning if you are not using 1.19, but it will work. Both datapack and resourcepack were tested on 1.16.5, 1.17.1, 1.18.2, and 1.19; and also on multiplayer)._
+_<a name="myfootnote1">1</a>: The resourcepack will give you a warning if you are not using 1.19, but it will work. Both datapack and resourcepack were tested on 1.16.5, 1.17.1, 1.18.2, and 1.19; and also on multiplayer._
 
 ## Features
 This datapack aims to make any vanilla feature available without hurting or using any mob. The currently implemented features, also available as individual datapacks, are:
