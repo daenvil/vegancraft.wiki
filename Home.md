@@ -1,4 +1,4 @@
-<img src="../datapack/pack.png" alt="logo" align="right"/>
+<img src="https://github.com/daenvil/vegancraft/blob/1.16.2%2B/datapack/pack.png" alt="logo" align="right"/>
 
 # Daenvil's Vegancraft
 A datapack/collection of datapacks\* which makes a vegan gamestyle possible in a vanilla-like way without missing any game features.
@@ -26,7 +26,7 @@ Both the datapack and the resourcepack are compatible with **any Minecraft versi
 ## Features
 This datapack aims to make any vanilla feature available without hurting or using any mob. The currently implemented features, also available as individual datapacks, are:
 
-<img src="./assets/vegan_food/pack.png" alt="logo" align="right"/>
+<img src="https://github.com/daenvil/vegancraft/blob/1.16.2%2B/docs/assets/vegan_food/pack.png" alt="logo" align="right"/>
 
 ### Plant-based Foods
 
