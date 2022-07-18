@@ -1,6 +1,5 @@
 <img src="https://github.com/daenvil/vegancraft/blob/1.16.2%2B/docs/assets/omni_pets/pack.png" align="right"/>
 
-# Omnivorous Pets
 A datapack that allows you to tame wolves and cats using any food.
 
 ## Download
