@@ -11,7 +11,7 @@ A datapack that adds vegan alternatives to dairy, eggs, honey, and meat.
 
 ## Features
 
-_- [Link to Youtube video showcasing all the features of this datapack](https://youtu.be/0FibGt2cS10)_
+- _[Link to Youtube video showcasing all the features of this datapack](https://youtu.be/0FibGt2cS10)_
 
 ### New recipes
 
