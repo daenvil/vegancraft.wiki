@@ -2,7 +2,7 @@
 
 A datapack that allows you to tame wolves and cats using any food.
 
-## Download
+## Downloads
 
 ### 1.19+ version
 ![Minecraft supported versions](https://img.shields.io/badge/supported%20MC%20versions-1.19%2B-green?style=flat-square)
