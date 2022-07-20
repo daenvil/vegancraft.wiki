@@ -22,7 +22,7 @@ A datapack that allows you to tame wolves and cats using any food.
 
 ## Features
 
-- [Link to Youtube video showcasing all the features of this datapack](https://youtu.be/V5IjyHmo3BI)
+- _[Link to Youtube video showcasing all the features of this datapack](https://youtu.be/V5IjyHmo3BI)_
 
 ### Taming
 
