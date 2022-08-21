@@ -94,8 +94,8 @@ If, for any reason, you want to remove these features, you can use the command "
 ## Reasoning for the recipes
 
 - All of the plant milk recipes are based on real plant-based milks (the sunflower representing sunflower seeds).
-- The egg replacements -wheat and potato- represent wheat and potato starch, respectively, both used in real-life egg-free baking.
-- Flower honey represents a kind of vegan honey that can be made by boiling flowers in water. Apple honey represents apple syrup, and there are also some recipes for vegan honey made from apple syrup or juice.
+- The egg replacements -wheat and potato- represent wheat flour and potato starch, respectively, both used in real-life egg-free baking.
+- Flower honey represents a kind of vegan honey that can be made by boiling flowers in water. Apple honey represents apple syrup, as there are also recipes for vegan honey made from apple syrup or juice.
 - Seitan is made by soaking wheat flour in water and filtering it. The stew/soup represents a marinade to give the seitan steak flavour.
 - Not-fish fillet is based on real recipes for "vegan fish", although in real life it is more common to use tofu for this.
 
