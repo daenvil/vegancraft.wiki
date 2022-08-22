@@ -47,6 +47,8 @@ Tame cats and wolves using any food. You don't need meat anymore to make animal 
 
 More info and individual datapack download: [Omnivorous Pets](https://github.com/daenvil/vegancraft/wiki/Omnivorous-Pets)
 
+<img src="https://github.com/daenvil/vegancraft/blob/1.19%2B/docs/assets/acacia_gum/pack.png" alt="logo" align="right"/>
+
 ### Acacia Gum (upcoming)
 
 Get gum from stripping acacia trees. A vegan alternative for slime.
