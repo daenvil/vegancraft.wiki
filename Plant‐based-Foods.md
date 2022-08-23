@@ -69,18 +69,17 @@ The [Vegancraft Resourcepack](#downloads) is required to see these textures in-g
 
 ***
 
-*Warning: due to the way I coded the recipes, sometimes the output will show the actual vanilla item instead of the knowledge book. If you want the custom item name and texture, just change the position of any ingredient and the output will change to the knowledge book. I decided to do it this way so the recipes show up in the in-game recipe book, instead of having to memorize them.*
-
-- Here is an example, the recipe shows a vanilla honey bottle, and changing the position of one ingredient outputs the knowledge book:
-<p align="center">
-  <img src="https://github.com/daenvil/vegancraft/blob/1.19%2B/docs/assets/vegan_food/screenshots/swap_ingredients.gif" alt="Swapping the position of two ingredients will change the output to a knowledge book, if it was not already" align="center" width=300 height=auto/>
-</p>
+> *Warning: due to the way I coded the recipes, sometimes the output will show the actual vanilla item instead of the knowledge book. If you want the custom item name and texture, just change the position of any ingredient and the output will change to the knowledge book. I decided to do it this way so the recipes show up in the in-game recipe book, instead of having to memorize them.*
+> - *Here is an example, the recipe shows a vanilla honey bottle, and changing the position of one ingredient outputs the knowledge book:*
+> <p align="center">
+>   <img src="https://github.com/daenvil/vegancraft/blob/1.19%2B/docs/assets/vegan_food/screenshots/swap_ingredients.gif" alt="Swapping the position of two ingredients will change the output to a knowledge book, if it was not already" align="center" width=300 height=auto/>
+> </p>
 
 ***
 
 ### Vegancraft
 
-This is a standalone datapack, but was originally designed as a part of Vegancraft, a collection of datapacks with the goal of making a vegan gamestyle possible in a vanilla-like way without missing any game features.
+This is a standalone datapack, but was designed as a part of [Vegancraft](https://github.com/daenvil/vegancraft/wiki), a collection of datapacks with the goal of making a vegan gamestyle possible in a vanilla-like way without missing any game features.
 
 As part of its integration on Vegancraft, this datapack includes the following additional features:
 
