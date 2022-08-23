@@ -4,9 +4,9 @@ A datapack that adds vegan alternatives to dairy, eggs, honey, and meat.
 
 ## Downloads
 ![Minecraft supported versions](https://img.shields.io/badge/supported%20MC%20versions-1.16.2%2B-green?style=flat-square)
-![Tested versions](https://img.shields.io/badge/tested%20in-1.16.5%2C%201.17.1%2C%201.18.2%2C%201.19-informational?style=flat-square)
+![Tested versions](https://img.shields.io/badge/tested%20in-1.16.5%2C%201.17.1%2C%201.18.2%2C%201.19.2-informational?style=flat-square)
 
-- Latest Release (v1): [PlanetMinecraft](https://www.planetminecraft.com/data-pack/plant-based-foods/) | [Github](https://github.com/daenvil/vegancraft/releases/download/v1a/plant-based_foods_v1.zip)
+- Latest Release (v1.0.1): [PlanetMinecraft](https://www.planetminecraft.com/data-pack/plant-based-foods/) | [Github (TBR)](https://github.com/daenvil/vegancraft/releases/download/v1c/plant-based_foods_v1.0.1.zip)
 - Required Resourcepack: [PlanetMinecraft](https://www.planetminecraft.com/data-pack/plant-based-foods/) | [Github](https://github.com/daenvil/vegancraft/releases/download/v1b/vegancraft-RP_v1b.zip)
 
 ## Features
@@ -16,13 +16,6 @@ A datapack that adds vegan alternatives to dairy, eggs, honey, and meat.
 ### New recipes
 
 These recipes will output a knowledge book, the knowledge book will convert automatically into the desired item once you click on it. ***Not compatible with recipe unlockers***.
-
-*Note: due to the way I coded the recipes, sometimes the output will show the actual vanilla item instead of the knowledge book. If you want the custom item name and texture, just change the position of any ingredient and the output will change to the knowledge book. I decided to do it this way so the recipes show up in the in-game recipe book, instead of having to memorize them.*
-
-- Here is an example, the recipe shows a vanilla honey bottle, and changing the position of one ingredient outputs the knowledge book:
-<p align="center">
-  <img src="https://github.com/daenvil/vegancraft/blob/1.19%2B/docs/assets/vegan_food/screenshots/swap_ingredients.gif" alt="Swapping the position of two ingredients will change the output to a knowledge book, if it was not already" align="center" width=300 height=auto/>
-</p>
 
 #### Plant-based milk
 Crafted with a water bucket, an empty bucket, and 6 wheat seeds, pumpkin seeds, potatoes, or sunflowers. *Behaves as a milk bucket*.
@@ -73,6 +66,17 @@ Each of the new food items has its own texture. Here they are compared to their 
 </p>
 
 The [Vegancraft Resourcepack](#downloads) is required to see these textures in-game.
+
+***
+
+*Warning: due to the way I coded the recipes, sometimes the output will show the actual vanilla item instead of the knowledge book. If you want the custom item name and texture, just change the position of any ingredient and the output will change to the knowledge book. I decided to do it this way so the recipes show up in the in-game recipe book, instead of having to memorize them.*
+
+- Here is an example, the recipe shows a vanilla honey bottle, and changing the position of one ingredient outputs the knowledge book:
+<p align="center">
+  <img src="https://github.com/daenvil/vegancraft/blob/1.19%2B/docs/assets/vegan_food/screenshots/swap_ingredients.gif" alt="Swapping the position of two ingredients will change the output to a knowledge book, if it was not already" align="center" width=300 height=auto/>
+</p>
+
+***
 
 ### Vegancraft
 
