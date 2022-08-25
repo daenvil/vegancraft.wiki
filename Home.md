@@ -53,6 +53,8 @@ More info and individual datapack download: [Omnivorous Pets](https://github.com
 
 Get gum from stripping acacia trees. A vegan alternative for slime.
 
+More info and individual datapack download: [Acacia Gum](https://github.com/daenvil/vegancraft/wiki/Acacia-Gum)
+
 ## Future Features
 Planned datapacks that are still in progress
 
