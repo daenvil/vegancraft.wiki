@@ -1,4 +1,4 @@
-<img src="https://github.com/daenvil/vegancraft/raw/1.19%2B/docs/assets/acacia_gum/pack.png" align="right"/>
+<img src="https://github.com/daenvil/vegancraft/blob/v1c/docs/assets/acacia_gum/pack.png" align="right"/>
 
 This datapack adds the item "Acacia Gumball" (a retextured Slimeball), which is obtained by stripping acacia logs.
 
@@ -6,10 +6,8 @@ This datapack adds the item "Acacia Gumball" (a retextured Slimeball), which is 
 ![Minecraft supported versions](https://img.shields.io/badge/supported%20MC%20versions-1.17%2B-green?style=flat-square)
 ![Tested versions](https://img.shields.io/badge/tested%20in-1.17.1%2C%201.18.2%2C%201.19.2-informational?style=flat-square)
 
-- Latest release (v1): [Github (TBR)](https://github.com/daenvil/vegancraft/releases/download/v1c/acacia_gum_v1.zip) | [PlanetMinecraft (TBR)](TBR)
-- Required resourcepack: [Github (TBR)](https://github.com/daenvil/vegancraft/releases/download/v1c/vegancraft-RP_v1c.zip) | [PlanetMinecraft (TBR)](TBR)
-
-**_Acacia Gum will be release some time in August 2022_**
+- Latest release (v1): [Github](https://github.com/daenvil/vegancraft/releases/download/v1c/acacia_gum_v1.zip) | [PlanetMinecraft](https://www.planetminecraft.com/data-pack/acacia-gum-slime-from-stripping-acacias/)
+- Required resourcepack: [Github](https://github.com/daenvil/vegancraft/releases/download/v1c/vegancraft-RP_v1c.zip) | [PlanetMinecraft](https://www.planetminecraft.com/data-pack/acacia-gum-slime-from-stripping-acacias/)
 
 ### Installation
 
@@ -23,7 +21,7 @@ This datapack adds the item "Acacia Gumball" (a retextured Slimeball), which is 
 - Acacia gumball behaves just as a regular slimeball but has a different texture and name. Use it to craft slime blocks, sticky pistons, etc. without the need of finding and killing slimes.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/daenvil/vegancraft/1.19%2B/docs/assets/acacia_gum/screenshots/example.gif" alt="Example of stripping an acacia tree and how the gumballs drop from it" align="center" width=300 height=auto/>
+  <img src="https://raw.githubusercontent.com/daenvil/vegancraft/blob/v1c/docs/assets/acacia_gum/screenshots/example.gif" alt="Example of stripping an acacia tree and how the gumballs drop from it" align="center" width=300 height=auto/>
 </p>
 
 ### Vegancraft
