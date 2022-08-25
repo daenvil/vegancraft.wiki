@@ -21,7 +21,7 @@ This datapack adds the item "Acacia Gumball" (a retextured Slimeball), which is 
 - Acacia gumball behaves just as a regular slimeball but has a different texture and name. Use it to craft slime blocks, sticky pistons, etc. without the need of finding and killing slimes.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/daenvil/vegancraft/blob/v1c/docs/assets/acacia_gum/screenshots/example.gif" alt="Example of stripping an acacia tree and how the gumballs drop from it" align="center" width=300 height=auto/>
+  <img src="https://raw.githubusercontent.com/daenvil/vegancraft/v1c/docs/assets/acacia_gum/screenshots/example.gif" alt="Example of stripping an acacia tree and how the gumballs drop from it" align="center" width=360 height=auto/>
 </p>
 
 ### Vegancraft
