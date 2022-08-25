@@ -1,4 +1,4 @@
-<img src="https://github.com/daenvil/vegancraft/blob/1.19%2B/docs/assets/omni_pets/pack.png" align="right"/>
+<img src="https://github.com/daenvil/vegancraft/blob/v1c/docs/assets/omni_pets/pack.png" align="right"/>
 
 A datapack that allows you to tame wolves and cats using any food.
 
@@ -31,7 +31,7 @@ Throw food at stray cats or wolves to attempt to tame them. They will eat any fo
 - Cats are picky eaters, so food consumed this way will only have a 20% chance of taming them.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/daenvil/vegancraft/1.19%2B/docs/assets/omni_pets/screenshots/example.gif" alt="Example of taming a wolf by throwing food at them" align="center" width=300 height=auto/>
+  <img src="https://raw.githubusercontent.com/daenvil/vegancraft/v1c/docs/assets/omni_pets/screenshots/example.gif" alt="Example of taming a wolf by throwing food at them" align="center" width=300 height=auto/>
 </p>
 
 #### Accepted foods
