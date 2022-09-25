@@ -4,6 +4,8 @@ _**(This page is under construction, and the datapack it refers to is not yet re
 
 A datapack that adds plant-based alternatives to leather, string, and wool.
 
+You will need my [Acacia Gum](https://github.com/daenvil/vegancraft/wiki/Acacia-Gum/) in order to have a vegan leather option (but it's not required to use this datapack).
+
 ## Downloads
 ![Minecraft supported versions](https://img.shields.io/badge/supported%20MC%20versions-1.16.2%2B-green?style=flat-square)
 ![Tested versions](https://img.shields.io/badge/tested%20in-1.16.5%2C%201.17.1%2C%201.18.2%2C%201.19.2-informational?style=flat-square)
@@ -73,7 +75,7 @@ As part of its integration on Vegancraft, this datapack includes the following a
 - Some xp will be awarded when crafting faux leather and plant string. The amount of xp is equivalent to that you would get by getting those items the "regular" way (breeding and killing cows/killing spiders).
 - Vegan ingredients detection: the datapack will try to determine if you are using vegan ingredients or not when crafting these items, labelling them if they are not vegan. Vegan and non-vegan items do not stack.
 <p align="center">
-  <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textiles/screenshots/slime_leather.png" alt="Egg-free cake with milk" align="center" width=200 height=auto/>
+  <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textiles/screenshots/slime_leather.png" alt="Faux leather with animal slime" align="center" width=200 height=auto/>
 </p>
 
 If, for any reason, you want to remove these features, you can use the command "**/function dnv.vegancraft:switch**" to disable them. You can also use that command to turn them on again.
