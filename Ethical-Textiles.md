@@ -52,12 +52,12 @@ Vines, sugar cane, and dripleaves can be used to craft **string**. Use 4 of thes
 **Cobwebs** can be crafted with 8 strings and a slime ball.
 
 ### Custom textures
-Faux leather and plant string have their own texture. Here they are compared to their vanilla counterparts:
+Faux leather has its own texture. Here it is compared to its vanilla counterpart:
 <p align="center">
   <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textiles/screenshots/texture_comparison.png" alt="Texture comparison" align="center" width=240 height=auto/>
 </p>
 
-The [Vegancraft Resourcepack](#downloads) is required to see these textures in-game.
+The [Vegancraft Resourcepack](#downloads) is required to see this texture in-game.
 
 > *Warning: due to the way I coded the recipes, sometimes the output will show the actual vanilla item instead of the knowledge book. If you want the custom item name and texture, just change the position of any ingredient and the output will change to the knowledge book. I decided to do it this way so the recipes show up in the in-game recipe book, instead of having to memorize them.*
 > - *Here is an example, the recipe shows a vanilla honey bottle, and changing the position of one ingredient outputs the knowledge book:*
