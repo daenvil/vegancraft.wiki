@@ -35,7 +35,7 @@ or 6:
 </p>
 
 #### Rudimentary beds
-**Beds** can be crafted with wooden planks and jungle leaves, hay, or grass, instead of wool.
+**Beds** can be crafted with 3 wooden planks and 3 hay, or 6 jungle leaves or grass.
 
 <p align="center">
   <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textures/screenshots/recipes/bed.gif" alt="Rudimentary bed recipes" align="center" width=300 height=auto/>
@@ -60,7 +60,7 @@ Faux leather has its own texture. Here it is compared to its vanilla counterpart
 The [Vegancraft Resourcepack](#downloads) is required to see this texture in-game.
 
 > *Warning: due to the way I coded the recipes, sometimes the output will show the actual vanilla item instead of the knowledge book. If you want the custom item name and texture, just change the position of any ingredient and the output will change to the knowledge book. I decided to do it this way so the recipes show up in the in-game recipe book, instead of having to memorize them.*
-> - *Here is an example, the recipe shows a vanilla honey bottle, and changing the position of one ingredient outputs the knowledge book:*
+> - *Here is an example, the recipe shows a vanilla bed, and changing the position of one ingredient outputs the knowledge book:*
 > <p align="center">
 >   <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textiles/screenshots/swap_ingredients.gif" alt="Swapping the position of two ingredients will change the output to a knowledge book, if it was not already" align="center" width=300 height=auto/>
 > </p>
