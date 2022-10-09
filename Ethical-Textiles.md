@@ -72,7 +72,7 @@ This is a standalone datapack, but was designed as a part of [Vegancraft](https:
 As part of its integration on Vegancraft, this datapack includes the following additional features:
 
 - A custom advancement tree.
-- Some xp will be awarded when crafting faux leather and plant string. The amount of xp is equivalent to that you would get by getting those items the "regular" way (breeding and killing cows/killing spiders).
+- Some xp will be awarded when crafting faux leather and plant string. For leather, the amount of xp is equivalent to that you would get by getting it the "regular" way (breeding and killing cows). For string, it is only 0.1 XP, since it's very easy to get.
 - Vegan ingredients detection: the datapack will try to determine if you are using vegan ingredients or not when crafting these items, labelling them if they are not vegan. Vegan and non-vegan items do not stack.
 <p align="center">
   <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textiles/screenshots/slime_leather.png" alt="Faux leather with animal slime" align="center" width=200 height=auto/>
