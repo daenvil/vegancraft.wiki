@@ -10,8 +10,8 @@ You will need my [Acacia Gum datapack](https://github.com/daenvil/vegancraft/wik
 ![Minecraft supported versions](https://img.shields.io/badge/supported%20MC%20versions-1.17%2B-green?style=flat-square)
 ![Tested versions](https://img.shields.io/badge/tested%20in-1.17.1%2C%201.18.2%2C%201.19.2-informational?style=flat-square)
 
-- Latest Release (v1): [PlanetMinecraft (TBR)](https://www.planetminecraft.com/data-pack/ethical_textiles/) | [Github (TBR)](https://github.com/daenvil/vegancraft/releases/download/v1d/ethical_textiles_v1.zip)
-- Required Resourcepack: [PlanetMinecraft (TBR)](https://www.planetminecraft.com/data-pack/plant-based-foods/) | [Github (TBR)](https://github.com/daenvil/vegancraft/releases/download/v1d/vegancraft-RP_v1d.zip)
+- Latest Release (v1): [PlanetMinecraft (TBR)](https://www.planetminecraft.com/data-pack/ethical-textiles-plant-string-and-leather/) | [Github (TBR)](https://github.com/daenvil/vegancraft/releases/download/v1d/ethical_textiles_v1.zip)
+- Required Resourcepack: [PlanetMinecraft (TBR)](https://www.planetminecraft.com/data-pack/ethical-textiles-plant-string-and-leather/) | [Github (TBR)](https://github.com/daenvil/vegancraft/releases/download/v1d/vegancraft-RP_v1d.zip)
 
 ## Features
 
