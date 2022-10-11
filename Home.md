@@ -29,7 +29,7 @@ _Note: the resourcepack will give you a warning if you are not using 1.19, but i
 - Drop the resourcepack zip file inside the "resourcepacks" folder of your minecraft folder.
 
 ## Features
-This datapack aims to make any vanilla feature available without hurting or using any mob. The currently implemented features, also available as individual datapacks, are:
+This datapack aims to make any vanilla feature available without hurting or using any mob. The currently implemented features, also available as individual datapacks, are listed below. 
 
 <img src="https://github.com/daenvil/vegancraft/blob/v1c/docs/assets/vegan_food/pack.png" alt="logo" align="right"/>
 
@@ -54,6 +54,12 @@ More info and individual datapack download: [Omnivorous Pets](https://github.com
 Get gum from stripping acacia trees. A vegan alternative for slime.
 
 More info and individual datapack download: [Acacia Gum](https://github.com/daenvil/vegancraft/wiki/Acacia-Gum)
+
+### Customization options
+
+- These individual datapacks are entirely modular, meaning that if you don't like one (or more) of them, you can just download all the rest of them without worrying about compatibility issues. The "full" datapack (downloadable at the top of the page) is just an optimized merged version of all of these datapacks.
+
+- As detailed on the individual datapacks, some features, such as custom advancements and XP rewards for crafting vegan items can be disabled by using the command "**/function dnv.vegancraft:toggle**". You can also use that command to turn them on again. This allows to play in an even more vanilla way, if desired.
 
 ## Future Features
 Planned datapacks that are still in progress
