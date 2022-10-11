@@ -74,7 +74,7 @@ Get wax from some plants, like in real life. A vegan alternative for honeycomb.
 
 You are allowed to:
 
-- Download, use, and edit this datapack<sup>[2](#myfootnote2)</sup> **for personal use**.
+- Download, use, and edit this datapack<sup>[1](#myfootnote1)</sup> **for personal use**.
 - Use this datapack or variations of it in a Minecraft server.
 - Create public content that uses this datapack or variations of it (e.g. gameplay videos on online platforms), as long as you **acknowledge me (Daenvil) as the author of this datapack** and provide a link to this Github repository.
 
@@ -82,7 +82,7 @@ You are not allowed to:
 
 - Publish this datapack or variations of it without explicit permission from me.
 
-_<a name="myfootnote2">2</a>: For all legal purposes, "this datapack" refers to all the files (source code, images, and any other) present in this repository._
+_<a name="myfootnote1">1</a>: For all legal purposes, "this datapack" refers to all the files (source code, images, and any other) present in this repository._
 
 ## Contributing
 If you wish to contribute in any way to the development of Vegancraft, you can [contact me](#contact) on any platform, I will gladly welcome feature suggestions or even collaborators.
