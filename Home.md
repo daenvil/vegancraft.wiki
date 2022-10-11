@@ -57,9 +57,9 @@ More info and individual datapack download: [Acacia Gum](https://github.com/daen
 
 ### Customization options
 
-- These individual datapacks are entirely modular, meaning that if you don't like one (or more) of them, you can just download all the rest of them without worrying about compatibility issues. The "full" datapack (downloadable at the top of the page) is just an optimized merged version of all of these datapacks.
+- **These individual datapacks are entirely modular**, meaning that if you don't like one (or more) of them, you can just download all the rest of them without worrying about compatibility issues. The "full" datapack (downloadable at the top of the page) is just an optimized merged version of all of these datapacks.
 
-- As detailed on the individual datapacks, some features, such as custom advancements and XP rewards for crafting vegan items can be disabled by using the command "**/function dnv.vegancraft:toggle**". You can also use that command to turn them on again. This allows to play in an even more vanilla way, if desired.
+- As detailed on the individual datapacks, some features, such as custom advancements and XP rewards for crafting vegan items, can be disabled by using the command "**/function dnv.vegancraft:toggle**". You can also use that command to turn them on again. This allows to play in an even more vanilla way, if desired.
 
 ## Future Features
 Planned datapacks that are still in progress
