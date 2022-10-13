@@ -55,6 +55,10 @@ Get gum from stripping acacia trees. A vegan alternative for slime.
 
 More info and individual datapack download: [Acacia Gum](https://github.com/daenvil/vegancraft/wiki/Acacia-Gum)
 
+### Resourcepack
+
+Most of these datapacks contain custom textures and item names. The Vegancraft resourcepack is needed in order to view them properly. For simplicity, this resourcepack is the same for all datapacks, and is available on the [Downloads](#Downloads) section.
+
 ### Customization options
 
 - **These individual datapacks are entirely modular**, meaning that if you don't like one (or more) of them, you can just download all the rest of them without worrying about compatibility issues. The "full" datapack (downloadable at the top of the page) is just an optimized merged version of all of these datapacks.
