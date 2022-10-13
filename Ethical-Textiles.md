@@ -80,6 +80,14 @@ As part of its integration on Vegancraft, this datapack includes the following a
 
 If, for any reason, you want to remove these features, you can use the command "**/function dnv.vegancraft:toggle**" to disable them. You can also use that command to turn them on again.
 
+### Future features
+
+In the future, I might consider:
+
+- Improving the existing recipes and advancements
+- Adding a recipe for plant-based "feathers", it would likely involve strings and paper or leaves, so it would fit within this datapack.
+- Improving the vegan advancement tree
+
 ## Reasoning for the recipes
 
 - Faux leather is based on real-world alternatives for leather, dark oak representing tree bark. Slime represents the plastic substances which are often used in their manufacture.
