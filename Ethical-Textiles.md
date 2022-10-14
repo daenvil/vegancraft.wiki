@@ -31,21 +31,21 @@ or 6:
 - Dried kelp.
 
 <p align="center">
-  <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textures/screenshots/recipes/leather.gif" alt="Faux leather recipes" align="center" width=300 height=auto/>
+  <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textiles/screenshots/recipes/leather.gif" alt="Faux leather recipes" align="center" width=300 height=auto/>
 </p>
 
 #### Rudimentary beds
 **Beds** can be crafted with 3 wooden planks and 3 hay, or 6 jungle leaves or grass.
 
 <p align="center">
-  <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textures/screenshots/recipes/bed.gif" alt="Rudimentary bed recipes" align="center" width=300 height=auto/>
+  <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textiles/screenshots/recipes/bed.gif" alt="Rudimentary bed recipes" align="center" width=300 height=auto/>
 </p>
 
 #### Plant-based string
 Vines, sugar cane, and dripleaves can be used to craft **string**. Use 4 of these strings to craft vegan "wool".
 
 <p align="center">
-  <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textures/screenshots/recipes/string.gif" alt="Plant string recipes" align="center" width=300 height=auto/>
+  <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textiles/screenshots/recipes/string.gif" alt="Plant string recipes" align="center" width=300 height=auto/>
 </p>
 
 #### Synthetic cobwebs
