@@ -45,7 +45,7 @@ or 6:
 Vines, sugar cane, and dripleaves can be used to craft **string**. Use 4 of these strings to craft vegan "wool".
 
 <p align="center">
-  <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textiles/screenshots/recipes/string.gif" alt="Plant string recipes" align="center" width=300 height=auto/>
+  <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textiles/screenshots/recipes/string.gif" alt="Plant string recipes" align="center" width=200 height=auto/>
 </p>
 
 #### Synthetic cobwebs
@@ -54,7 +54,7 @@ Vines, sugar cane, and dripleaves can be used to craft **string**. Use 4 of thes
 ### Custom textures
 Faux leather and plant string have their own texture. Here they are compared to their vanilla counterparts:
 <p align="center">
-  <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textiles/screenshots/texture_comparison.png" alt="Texture comparison" align="center" width=240 height=auto/>
+  <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textiles/screenshots/texture_comparison.png" alt="Texture comparison" align="center" width=120 height=auto/>
 </p>
 
 The [Vegancraft Resourcepack](#downloads) is required to see this texture in-game.
