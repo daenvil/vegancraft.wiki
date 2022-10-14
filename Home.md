@@ -12,17 +12,17 @@ You can either download the full collection in a single datapack or [download th
 ![Minecraft supported versions](https://img.shields.io/badge/supported%20MC%20versions-1.19%2B-green?style=flat-square)
 ![Tested versions](https://img.shields.io/badge/tested%20in-1.19.2-informational?style=flat-square)
 
-- Latest release (v1c): [Github](https://github.com/daenvil/vegancraft/releases/download/v1c/vegancraft-DP_v1c.zip)
-- Required resourcepack: [Github](https://github.com/daenvil/vegancraft/releases/download/v1c/vegancraft-RP_v1c.zip)
+- Latest release (v1d): [Github](https://github.com/daenvil/vegancraft/releases/download/v1d/vegancraft-DP_v1d.zip)
+- Required resourcepack: [Github](https://github.com/daenvil/vegancraft/releases/download/v1d/vegancraft-RP_v1d.zip)
 
 ### 1.17-1.18.2 version
 ![Minecraft supported versions](https://img.shields.io/badge/supported%20MC%20versions-1.17--1.18.2-green?style=flat-square)
 ![Tested versions](https://img.shields.io/badge/tested%20in-1.17.1%2C%201.18.2-informational?style=flat-square)
 
-- Latest release (v1c-mc1.17-1.18.2): [Github](https://github.com/daenvil/vegancraft/releases/download/v1c-mc1.17-1.18.2/vegancraft-DP_v1c-mc1.17-1.18.2.zip)
-- Required resourcepack: [Github](https://github.com/daenvil/vegancraft/releases/download/v1c-mc1.17-1.18.2/vegancraft-RP_v1c.zip)
+- Latest release (v1d-mc1.17-1.18.2): [Github](https://github.com/daenvil/vegancraft/releases/download/v1d-mc1.17-1.18.2/vegancraft-DP_v1d-mc1.17-1.18.2.zip)
+- Required resourcepack: [Github](https://github.com/daenvil/vegancraft/releases/download/v1d-mc1.17-1.18.2/vegancraft-RP_v1d.zip)
 
-_Note: the resourcepack will give you a warning if you are not using 1.19, but it will work. Both datapack and resourcepack were tested on the mentioned versions; and also on multiplayer._
+_Note: The resourcepack will give you a warning if you are not using 1.19, but it will work. Both datapack and resourcepack were tested on the mentioned versions; and also on multiplayer._
 
 ### Installation
 - Drop the datapack zip file inside the "datapacks" folder of your world folder (*\<your minecraft folder\>/saves/\<your world\>/datapacks/*).
