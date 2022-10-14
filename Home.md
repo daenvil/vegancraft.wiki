@@ -37,7 +37,7 @@ This datapack aims to make any vanilla feature available without hurting or usin
 
 Vegan alternatives to dairy, eggs, honey, and meat.
 
-More info and individual datapack download: [Plant-based Foods](https://github.com/daenvil/vegancraft/wiki/Plant%E2%80%90based-Foods)
+More info and individual datapack download: _[Plant-based Foods](https://github.com/daenvil/vegancraft/wiki/Plant%E2%80%90based-Foods)_
 
 <img src="https://github.com/daenvil/vegancraft/blob/v1c/docs/assets/omni_pets/pack.png" alt="logo" align="right"/>
 
@@ -45,7 +45,7 @@ More info and individual datapack download: [Plant-based Foods](https://github.c
 
 Tame cats and wolves using any food. You don't need meat anymore to make animal friends!
 
-More info and individual datapack download: [Omnivorous Pets](https://github.com/daenvil/vegancraft/wiki/Omnivorous-Pets)
+More info and individual datapack download: _[Omnivorous Pets](https://github.com/daenvil/vegancraft/wiki/Omnivorous-Pets)_
 
 <img src="https://github.com/daenvil/vegancraft/blob/v1c/docs/assets/acacia_gum/pack.png" alt="logo" align="right"/>
 
@@ -53,7 +53,13 @@ More info and individual datapack download: [Omnivorous Pets](https://github.com
 
 Get gum from stripping acacia trees. A vegan alternative for slime.
 
-More info and individual datapack download: [Acacia Gum](https://github.com/daenvil/vegancraft/wiki/Acacia-Gum)
+More info and individual datapack download: _[Acacia Gum](https://github.com/daenvil/vegancraft/wiki/Acacia-Gum)_
+
+<img src="[./assets/ethical_textiles/pack.png](https://github.com/daenvil/vegancraft/blob/v1c/docs/assets/ethical_textiles/pack.png)" alt="logo" align="right"/>
+
+### Ethical Textiles
+
+Plant-based alternatives for string, leather, and beds. Use together with _Acacia Gum_ to have fully vegan leather.
 
 ### Resourcepack
 
@@ -66,13 +72,20 @@ Most of these datapacks contain custom textures and item names. The Vegancraft r
 - As detailed on the individual datapacks, some features, such as custom advancements or XP rewards for crafting vegan items, can be disabled by using the command "**/function dnv.vegancraft:toggle**". You can also use that command to turn them on again. This allows to play in an even more vanilla way, if desired.
 
 ## Future Features
+
 Planned datapacks that are still in progress
 
 ### Ethical Textiles
+
 Alternatives for string, wool, and leather.
 
 ### Plant Wax
+
 Get wax from some plants, like in real life. A vegan alternative for honeycomb.
+
+### Copper horns
+
+Craft horns using copper and wax.
 
 ## Legal terms
 
@@ -89,9 +102,11 @@ You are not allowed to:
 _<a name="myfootnote1">1</a>: For all legal purposes, "this datapack" refers to all the files (source code, images, and any other) present in this repository._
 
 ## Contributing
+
 If you wish to contribute in any way to the development of Vegancraft, you can [contact me](#contact) on any platform, I will gladly welcome feature suggestions or even collaborators.
 
 You can also [create an Issue](https://github.com/daenvil/vegancraft/issues/new/choose) on this repository for bug reports, feature requests, contributions, or any question you may have.
 
 ### Translations
+
 If you wish to translate this datapack to your language(s) (or fix any already existing one), just use the "lang" files you can find inside the resorcepack as template, and send your version to me either via a pull request or an issue. I will credit you as translator on here, on the corresponding datapacks' PlanetMinecraft pages, and on the README file of the resourcepack.
