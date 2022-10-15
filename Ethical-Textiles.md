@@ -1,7 +1,5 @@
 <img src="https://github.com/daenvil/vegancraft/blob/v1d/docs/assets/ethical_textiles/pack.png" alt="logo" align="right"/>
 
-_**(This page is under construction, and the datapack it refers to is not yet released, it will be available somewhere in October 2022)**_
-
 A datapack that adds plant-based alternatives to leather, string, and wool.
 
 You will need my [Acacia Gum datapack](https://github.com/daenvil/vegancraft/wiki/Acacia-Gum/) in order to have a vegan leather option (but it's not required to use this datapack).
@@ -10,8 +8,8 @@ You will need my [Acacia Gum datapack](https://github.com/daenvil/vegancraft/wik
 ![Minecraft supported versions](https://img.shields.io/badge/supported%20MC%20versions-1.17%2B-green?style=flat-square)
 ![Tested versions](https://img.shields.io/badge/tested%20in-1.17.1%2C%201.18.2%2C%201.19.2-informational?style=flat-square)
 
-- Latest Release (v1): [PlanetMinecraft (TBR)](https://www.planetminecraft.com/data-pack/ethical-textiles-plant-string-and-leather/) | [Github (TBR)](https://github.com/daenvil/vegancraft/releases/download/v1d/ethical_textiles_v1.zip)
-- Required Resourcepack: [PlanetMinecraft (TBR)](https://www.planetminecraft.com/data-pack/ethical-textiles-plant-string-and-leather/) | [Github (TBR)](https://github.com/daenvil/vegancraft/releases/download/v1d/vegancraft-RP_v1d.zip)
+- Latest Release (v1): [PlanetMinecraft](https://www.planetminecraft.com/data-pack/ethical-textiles-plant-string-and-leather/) | [Github](https://github.com/daenvil/vegancraft/releases/download/v1d/ethical_textiles_v1.zip)
+- Required Resourcepack: [PlanetMinecraft](https://www.planetminecraft.com/data-pack/ethical-textiles-plant-string-and-leather/) | [Github](https://github.com/daenvil/vegancraft/releases/download/v1d/vegancraft-RP_v1d.zip)
 
 ## Features
 
