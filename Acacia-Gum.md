@@ -38,3 +38,5 @@ If, for any reason, you want to remove these features, you can use the command "
 ## Reasoning
 
 On the search of a plant-based alternative for slime, I thought gum was the most similar thing in real life. Both the texture and way of obtaining "Acacia Gumball" are based on real-life acacia gum (also known as *gum arabica*), which is obtained from the bark of acacias.
+
+I decided to restrict this to only acacia (despite other real-life trees producing gum as well) in order to not make the mechanic too easy and exploitable. Acacia has the advantage of being available only on savannas (encouraging players to explore, just as they need to explore to find slimes), and having small trunks, which means that it isn't as easily farmed as, for example, spruce or jungle trees.
