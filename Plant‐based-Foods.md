@@ -86,7 +86,7 @@ As part of its integration on Vegancraft, this datapack includes the following a
   <img src="https://github.com/daenvil/vegancraft/blob/v1c/docs/assets/vegan_food/screenshots/meat_fillet.png" alt="Not-fish fillet with meat" align="center" width=200 height=auto/>
 </p>
 
-- Cats and wolves tamed with vegan food will have a green collar by default, instead of the usual red (check out my *Omnivorous Pets* datapack (*to be released*)  if you want to tame wolves and cats with more kinds of foods).
+- Cats and wolves tamed with vegan food will have a green collar by default, instead of the usual red (check out my *[Omnivorous Pets](https://github.com/daenvil/vegancraft/wiki/Omnivorous-Pets)* datapack if you want to tame wolves and cats with more kinds of foods).
 
 If, for any reason, you want to remove these features, you can use the command "**/function dnv.vegancraft:toggle**" to disable them. You can also use that command to turn them on again.
 
