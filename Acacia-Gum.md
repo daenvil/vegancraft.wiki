@@ -7,7 +7,7 @@ This datapack adds the item "Acacia Gumball" (a retextured Slimeball), which is 
 ![Tested versions](https://img.shields.io/badge/tested%20in-1.17.1%2C%201.18.2%2C%201.19.2-informational?style=flat-square)
 
 - Latest release (v1): [Github](https://github.com/daenvil/vegancraft/releases/download/v1c/acacia_gum_v1.zip) | [PlanetMinecraft](https://www.planetminecraft.com/data-pack/acacia-gum-slime-from-stripping-acacias/)
-- Required resourcepack: [Github](https://github.com/daenvil/vegancraft/releases/download/v1c/vegancraft-RP_v1c.zip) | [PlanetMinecraft](https://www.planetminecraft.com/data-pack/acacia-gum-slime-from-stripping-acacias/)
+- Required resourcepack: [Github](https://github.com/daenvil/vegancraft/releases/download/v1d/vegancraft-RP_v1d.zip) | [PlanetMinecraft](https://www.planetminecraft.com/data-pack/acacia-gum-slime-from-stripping-acacias/)
 
 ### Installation
 
