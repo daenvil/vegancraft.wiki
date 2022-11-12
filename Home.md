@@ -1,3 +1,11 @@
+> **Important: as of november 2022, this wiki is deprecated**. All new info will be published at my new website:
+>
+> [daenvil.github.io/MCDatapacks/vegancraft.html](https://daenvil.github.io/MCDatapacks/vegancraft.html)
+>
+> This wiki may contain outdated info and it will be removed after some months have passed since the transition.
+
+***
+
 <img src="https://github.com/daenvil/vegancraft/blob/v1c/datapack/pack.png" alt="logo" align="right"/>
 
 # Daenvil's Vegancraft
