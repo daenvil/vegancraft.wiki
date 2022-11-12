@@ -1,3 +1,11 @@
+> **Important: as of november 2022, this wiki is deprecated**. All new info will be published at my new website:
+>
+> [daenvil.github.io/MCDatapacks/vegancraft.html](https://daenvil.github.io/MCDatapacks/vegancraft.html)
+>
+> This wiki may contain outdated info and it will be removed after some months have passed since the transition.
+
+***
+
 <img src="https://github.com/daenvil/vegancraft/blob/v1c/docs/assets/acacia_gum/pack.png" align="right"/>
 
 This datapack adds the item "Acacia Gumball" (a retextured Slimeball), which is obtained by stripping acacia logs.
